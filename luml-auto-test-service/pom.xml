@@ -18,7 +18,7 @@
 
         <cucumber.version>7.18.1</cucumber.version>
         <!-- junit  Jupiter 5.10.0 需要 Platform 1.10.0 -->
-        <Junit5.version>5.10.0</Junit5.version>
+        <!--<Junit5.version>5.10.0</Junit5.version>--> <!-- 移动到父工程类 -->
         <JunitPlatformSuit.version>1.10.0</JunitPlatformSuit.version>
 
         <!--<selenium.version>4.16.1</selenium.version>-->
@@ -34,7 +34,7 @@
             <scope>test</scope>
         </dependency>
 
-        <!-- Cucumber JUnit Platform Engine -->
+        <!-- Cucumber JUnit Platform Engine/Cucumber JUnit 5 Engine -->
         <dependency>
             <groupId>io.cucumber</groupId>
             <artifactId>cucumber-junit-platform-engine</artifactId>
@@ -51,34 +51,7 @@
             <scope>test</scope>
         </dependency>
 
-        <!--2、JUnit5  推荐：一行搞定 -->
-        <dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter</artifactId>
-            <version>${Junit5.version}</version>
-            <scope>test</scope>
-        </dependency>
-        <!--2 JUnit5 Jupiter API -->
-        <!--<dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter-api</artifactId>
-            <version>5.8.2</version>
-            <scope>test</scope>
-        </dependency>-->
-        <!--2 JUnit5 Jupiter Engine -->
-        <!-- <dependency>
-             <groupId>org.junit.jupiter</groupId>
-             <artifactId>junit-jupiter-engine</artifactId>
-             <version>5.8.2</version>
-             <scope>test</scope>
-         </dependency>-->
-        <!--2 JUnit5 Jupiter Params 参数化测试-->
-        <!-- <dependency>
-             <groupId>org.junit.jupiter</groupId>
-             <artifactId>junit-jupiter-params</artifactId>
-             <version>5.8.2</version>
-             <scope>test</scope>
-         </dependency>-->
+
 
 
         <!-- Selenium WebDriver -->

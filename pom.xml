@@ -25,6 +25,7 @@
         <jackson.version>2.19.4</jackson.version>
         <bouncycastle.version>1.75</bouncycastle.version>
 
+        <Junit5.version>5.10.0</Junit5.version>
 
         <line.coverage.constant>0.80</line.coverage.constant>
         <branch.coverage.constant>0.70</branch.coverage.constant>
@@ -241,6 +242,36 @@
             <scope>compile</scope>
         </dependency>
 
+
+        <!--2、JUnit5  推荐：一行搞定 -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>${Junit5.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <!--2 JUnit5 Jupiter API -->
+        <!--<dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter-api</artifactId>
+            <version>5.8.2</version>
+            <scope>test</scope>
+        </dependency>-->
+        <!--2 JUnit5 Jupiter Engine -->
+        <!-- <dependency>
+             <groupId>org.junit.jupiter</groupId>
+             <artifactId>junit-jupiter-engine</artifactId>
+             <version>5.8.2</version>
+             <scope>test</scope>
+         </dependency>-->
+        <!--2 JUnit5 Jupiter Params 参数化测试-->
+        <!-- <dependency>
+             <groupId>org.junit.jupiter</groupId>
+             <artifactId>junit-jupiter-params</artifactId>
+             <version>5.8.2</version>
+             <scope>test</scope>
+         </dependency>-->
+
         <!-- 3、TestNG -->
         <dependency>
             <groupId>org.testng</groupId>
@@ -264,6 +295,7 @@
             <version>3.27.6</version> <!-- 请使用最新稳定版本 -->
             <scope>test</scope>
         </dependency>
+
 
 
 

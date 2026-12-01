@@ -17,44 +17,22 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
         <!-- junit  Jupiter 5.10.0 需要 Platform 1.10.0 -->
-        <Junit5.version>5.10.0</Junit5.version>
-
+       <!-- <Junit5.version>5.10.0</Junit5.version> --><!-- 移动到父工程了 -->
 
         <spock.version>2.4-groovy-4.0</spock.version>
         <groovy.version>4.0.23</groovy.version>
     </properties>
 
     <dependencies>
-        <!--2、JUnit5  推荐：一行搞定 -->
-        <dependency>
+        <!--2、JUnit5  推荐：一行搞定  移动到父工程了-->
+      <!--  <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
             <version>${Junit5.version}</version>
             <scope>test</scope>
-        </dependency>
-        <!--2 JUnit5 Jupiter API -->
-        <!--<dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter-api</artifactId>
-            <version>5.8.2</version>
-            <scope>test</scope>
         </dependency>-->
-        <!--2 JUnit5 Jupiter Engine -->
-        <!-- <dependency>
-             <groupId>org.junit.jupiter</groupId>
-             <artifactId>junit-jupiter-engine</artifactId>
-             <version>5.8.2</version>
-             <scope>test</scope>
-         </dependency>-->
-        <!--2 JUnit5 Jupiter Params 参数化测试-->
-        <!-- <dependency>
-             <groupId>org.junit.jupiter</groupId>
-             <artifactId>junit-jupiter-params</artifactId>
-             <version>5.8.2</version>
-             <scope>test</scope>
-         </dependency>-->
 
-        <!-- 6、Spock：基于 Groovy 的测试框架+ JUnit -->
+        <!-- Spock：基于 Groovy 的测试框架+ JUnit -->
         <dependency>
             <groupId>org.spockframework</groupId>
             <artifactId>spock-core</artifactId>

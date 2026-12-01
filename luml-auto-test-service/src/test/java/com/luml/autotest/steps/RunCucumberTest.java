@@ -21,7 +21,7 @@ import static io.cucumber.junit.platform.engine.Constants.PLUGIN_PROPERTY_NAME;
      *      通过 @SelectClasspathResource("features")，指定 .feature 文件所在的类路径目录。如果没有这个配置，JUnit 可能不知道去哪里扫描 Gherkin 脚本。
      * 全局配置 Cucumber 行为‌
      *      通过 @ConfigurationParameter，集中管理关键配置，例如：
-                 * ‌Glue Code 位置‌：cucumber.glue 指定 Step Definitions 和 Hooks 所在的 Java 包路径。
+                 *  Glue Code 位置‌：cucumber.glue 指定 Step Definitions 和 Hooks 所在的 Java 包路径。
                  * ‌报告输出‌：cucumber.plugin 定义生成 HTML、JSON 或控制台pretty格式报告。
                  * ‌标签过滤‌：cucumber.filter.tags 决定只运行带有特定标签（如 @smoke）的场景。
  */
