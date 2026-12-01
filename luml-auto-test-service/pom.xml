@@ -15,6 +15,80 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+        <cucumber.version>7.18.1</cucumber.version>
+        <!-- junit  Jupiter 5.10.0 需要 Platform 1.10.0 -->
+        <Junit5.version>5.10.0</Junit5.version>
+        <JunitPlatformSuit.version>1.10.0</JunitPlatformSuit.version>
+
+        <!--<selenium.version>4.16.1</selenium.version>-->
     </properties>
+
+
+    <dependencies>
+        <!-- Cucumber Java -->
+        <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-java</artifactId>
+            <version>${cucumber.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- Cucumber JUnit Platform Engine -->
+        <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-junit-platform-engine</artifactId>
+            <version>${cucumber.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- JUnit Jupiter 在 parent pom -->
+        <!-- JUnit Platform Suite API (如果使用 JUnit 5 Suite) -->
+        <dependency>
+            <groupId>org.junit.platform</groupId>
+            <artifactId>junit-platform-suite</artifactId>
+            <version>${JunitPlatformSuit.version}</version> <!-- 请使用适合你项目的版本 -->
+            <scope>test</scope>
+        </dependency>
+
+        <!--2、JUnit5  推荐：一行搞定 -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>${Junit5.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <!--2 JUnit5 Jupiter API -->
+        <!--<dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter-api</artifactId>
+            <version>5.8.2</version>
+            <scope>test</scope>
+        </dependency>-->
+        <!--2 JUnit5 Jupiter Engine -->
+        <!-- <dependency>
+             <groupId>org.junit.jupiter</groupId>
+             <artifactId>junit-jupiter-engine</artifactId>
+             <version>5.8.2</version>
+             <scope>test</scope>
+         </dependency>-->
+        <!--2 JUnit5 Jupiter Params 参数化测试-->
+        <!-- <dependency>
+             <groupId>org.junit.jupiter</groupId>
+             <artifactId>junit-jupiter-params</artifactId>
+             <version>5.8.2</version>
+             <scope>test</scope>
+         </dependency>-->
+
+
+        <!-- Selenium WebDriver -->
+       <!-- <dependency>
+            <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-java</artifactId>
+            <version>${selenium.version}</version>
+        </dependency>-->
+    </dependencies>
+
+
 
 </project>

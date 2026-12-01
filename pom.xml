@@ -24,9 +24,8 @@
         <fastjson.version>1.2.83</fastjson.version>
         <jackson.version>2.19.4</jackson.version>
         <bouncycastle.version>1.75</bouncycastle.version>
-        <Junit5.version>5.8.2</Junit5.version>
-        <groovy.version>4.0.23</groovy.version>
-        <spock.version>2.3-groovy-4.0</spock.version>
+
+
         <line.coverage.constant>0.80</line.coverage.constant>
         <branch.coverage.constant>0.70</branch.coverage.constant>
     </properties>
@@ -224,12 +223,7 @@
             <artifactId>kryo</artifactId>
             <version>5.6.2</version>
         </dependency>
-        <dependency>
-            <groupId>junit</groupId>
-            <artifactId>junit</artifactId>
-            <version>4.13.1</version>
-            <scope>compile</scope>
-        </dependency>
+
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
@@ -247,34 +241,6 @@
             <scope>compile</scope>
         </dependency>
 
-        <!--2、JUnit5  推荐：一行搞定 -->
-        <dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter</artifactId>
-            <version>${Junit5.version}</version>
-            <scope>test</scope>
-        </dependency>
-        <!--2 JUnit5 Jupiter API -->
-        <!--<dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter-api</artifactId>
-            <version>5.8.2</version>
-            <scope>test</scope>
-        </dependency>-->
-        <!--2 JUnit5 Jupiter Engine -->
-       <!-- <dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter-engine</artifactId>
-            <version>5.8.2</version>
-            <scope>test</scope>
-        </dependency>-->
-        <!--2 JUnit5 Jupiter Params 参数化测试-->
-       <!-- <dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter-params</artifactId>
-            <version>5.8.2</version>
-            <scope>test</scope>
-        </dependency>-->
         <!-- 3、TestNG -->
         <dependency>
             <groupId>org.testng</groupId>
@@ -282,6 +248,7 @@
             <version>7.1.0</version>
             <scope>compile</scope>
         </dependency>
+
         <!-- 4、mockito -->
         <dependency>
             <groupId>org.mockito</groupId>
@@ -289,6 +256,7 @@
             <version>4.5.1</version> <!-- 请检查最新版本 -->
             <scope>test</scope>
         </dependency>
+
         <!-- 5、AssertJ 用于Java 的流式断言库 -->
         <dependency>
             <groupId>org.assertj</groupId>
@@ -297,27 +265,7 @@
             <scope>test</scope>
         </dependency>
 
-        <!-- 6、Spock：基于 Groovy 的测试框架+ JUnit -->
-        <dependency>
-            <groupId>org.spockframework</groupId>
-            <artifactId>spock-core</artifactId>
-            <version>${spock.version}</version>
-            <scope>test</scope>
-        </dependency>
-        <!-- spock依赖groovy -->
-        <dependency>
-            <groupId>org.apache.groovy</groupId>
-            <artifactId>groovy</artifactId>
-            <version>${groovy.version}</version>
-        </dependency>
 
-
-        <!--<dependency>
-            <groupId>org.codehaus.groovy</groupId>
-            <artifactId>groovy</artifactId>
-            <version>3.0.17</version>
-            <scope>test</scope>
-        </dependency>-->
 
 
     </dependencies>

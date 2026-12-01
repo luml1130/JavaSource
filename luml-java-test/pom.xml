@@ -16,40 +16,60 @@
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <cucumber.version>7.11.1</cucumber.version>
-        <selenium.version>4.16.1</selenium.version>
+        <!-- junit  Jupiter 5.10.0 需要 Platform 1.10.0 -->
+        <Junit5.version>5.10.0</Junit5.version>
+
+
+        <spock.version>2.4-groovy-4.0</spock.version>
+        <groovy.version>4.0.23</groovy.version>
     </properties>
 
     <dependencies>
-        <!-- Cucumber Java -->
+        <!--2、JUnit5  推荐：一行搞定 -->
         <dependency>
-            <groupId>io.cucumber</groupId>
-            <artifactId>cucumber-java</artifactId>
-            <version>${cucumber.version}</version>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>${Junit5.version}</version>
             <scope>test</scope>
         </dependency>
-        <!-- Cucumber JUnit Platform Engine -->
+        <!--2 JUnit5 Jupiter API -->
+        <!--<dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter-api</artifactId>
+            <version>5.8.2</version>
+            <scope>test</scope>
+        </dependency>-->
+        <!--2 JUnit5 Jupiter Engine -->
+        <!-- <dependency>
+             <groupId>org.junit.jupiter</groupId>
+             <artifactId>junit-jupiter-engine</artifactId>
+             <version>5.8.2</version>
+             <scope>test</scope>
+         </dependency>-->
+        <!--2 JUnit5 Jupiter Params 参数化测试-->
+        <!-- <dependency>
+             <groupId>org.junit.jupiter</groupId>
+             <artifactId>junit-jupiter-params</artifactId>
+             <version>5.8.2</version>
+             <scope>test</scope>
+         </dependency>-->
+
+        <!-- 6、Spock：基于 Groovy 的测试框架+ JUnit -->
         <dependency>
-            <groupId>io.cucumber</groupId>
-            <artifactId>cucumber-junit-platform-engine</artifactId>
-            <version>${cucumber.version}</version>
+            <groupId>org.spockframework</groupId>
+            <artifactId>spock-core</artifactId>
+            <version>${spock.version}</version>
             <scope>test</scope>
         </dependency>
-        <!-- JUnit Jupiter 在 parent pom -->
-        <!-- JUnit Platform Suite API (如果使用 JUnit 5 Suite) -->
+        <!-- spock依赖groovy -->
         <dependency>
-            <groupId>org.junit.platform</groupId>
-            <artifactId>junit-platform-suite</artifactId>
-            <version>1.9.1</version> <!-- 请使用适合你项目的版本 -->
-            <scope>test</scope>
+            <groupId>org.apache.groovy</groupId>
+            <artifactId>groovy</artifactId>
+            <version>${groovy.version}</version>
         </dependency>
 
-        <!-- Selenium WebDriver -->
-        <dependency>
-            <groupId>org.seleniumhq.selenium</groupId>
-            <artifactId>selenium-java</artifactId>
-            <version>${selenium.version}</version>
-        </dependency>
+
+
     </dependencies>
 
     <build>
