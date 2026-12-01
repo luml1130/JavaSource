@@ -16,11 +16,11 @@
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <!-- junit  Jupiter 5.10.0 需要 Platform 1.10.0 -->
-       <!-- <Junit5.version>5.10.0</Junit5.version> --><!-- 移动到父工程了 -->
-
         <spock.version>2.4-groovy-4.0</spock.version>
         <groovy.version>4.0.23</groovy.version>
+        <!--spock-core 2.4-groovy-4.0：要求 JUnit 5.14.1, 父工程是5.10.1 此处大于父工程-->>
+        <Junit5.version>5.14.1</Junit5.version>
+
     </properties>
 
     <dependencies>
