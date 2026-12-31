@@ -1,4 +1,4 @@
-package com.luml.source.java.jdkNewFeature.jdk8.functional.BaseFour.consumer;
+package com.luml.newFeature.jdk8.functional.baseFour.condumer;
 
 import com.luml.source.domain.User3;
 import org.junit.Test;
