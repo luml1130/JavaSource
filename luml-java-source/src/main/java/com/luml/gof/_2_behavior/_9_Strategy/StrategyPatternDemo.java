@@ -108,7 +108,6 @@ public class StrategyPatternDemo {
 
         // 场景1: 普通会员
         ShoppingCart cart = new ShoppingCart(new NormalMemberStrategy());
-
         double finalPrice = cart.checkout(goodsPrice);
         System.out.println("应付金额: " + finalPrice + " 元\n");
 
